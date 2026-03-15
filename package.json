@@ -9,13 +9,17 @@
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
+  "activationEvents": ["*"],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
-        "command": "perplexity-project-ai.helloWorld",
-        "title": "Hello World"
+        "command": "perplexity.setApiKey",
+        "title": "Perplexity: Set API Key"
+      },
+      {
+        "command": "perplexity.editProject", 
+        "title": "Perplexity: Edit Project"
       }
     ]
   },
@@ -29,7 +33,7 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "22.x",
+    "@types/node": "^22.19.15",
     "@types/node-fetch": "^2.6.13",
     "@types/vscode": "^1.110.0",
     "@vscode/test-cli": "^0.0.11",
